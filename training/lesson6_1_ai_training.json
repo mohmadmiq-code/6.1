@@ -1,0 +1,39 @@
+{
+  "version": "6.1.0",
+  "course": "STAT 102",
+  "chapter": "6",
+  "lesson": "6.1",
+  "title": "المتغيّرات العشوائية ودالة التوزيع التراكمي",
+  "mode": "internal_training_api",
+  "external_api": false,
+  "skills": [
+    "sample_space",
+    "random_variable_mapping",
+    "value_set",
+    "probability_by_counting",
+    "random_variable_verification",
+    "point_mass_random_variable",
+    "cdf_construction",
+    "cdf_graph_reading",
+    "cdf_interval_probability"
+  ],
+  "rules": {
+    "first_wrong": "branch_specific_diagnosis_without_answer",
+    "second_wrong": "branch_review_then_full_solution",
+    "help_buttons": [
+      "اشرح أكثر",
+      "اعرض القاعدة",
+      "مثال مشابه",
+      "اعرض الحل"
+    ],
+    "graph_questions": "four_actual_graph_choices",
+    "offline_mathjax": true
+  },
+  "question_ids": [
+    "61_random_variable_mapping",
+    "61_cards_with_replacement",
+    "61_point_mass",
+    "61_build_cdf",
+    "61_read_cdf"
+  ]
+}

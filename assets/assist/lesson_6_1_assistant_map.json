@@ -1,0 +1,62 @@
+{
+  "lesson": "6.1",
+  "course": "STAT 102",
+  "platform": "Core Up",
+  "offline": true,
+  "policy": {
+    "first_wrong": "تشخيص موجّه للفرع المخطئ فقط دون كشف الإجابة",
+    "second_wrong": "مراجعة إجابة الطالب فرعًا فرعًا ثم الحل الكامل خطوة بخطوة",
+    "buttons": [
+      "اشرح أكثر",
+      "اعرض القاعدة",
+      "مثال مشابه",
+      "اعرض الحل"
+    ],
+    "graph_mode": "أربعة رسوم فعلية مرتبة عشوائيًا واختيار واحد صحيح",
+    "math": "MathJax محلي واتجاه المعادلات من اليسار إلى اليمين"
+  },
+  "questions": [
+    {
+      "id": "61_random_variable_mapping",
+      "skills": [
+        "sample_space",
+        "random_variable_mapping",
+        "value_set",
+        "probability_by_counting"
+      ]
+    },
+    {
+      "id": "61_cards_with_replacement",
+      "skills": [
+        "value_set",
+        "random_variable_verification",
+        "probability_by_counting"
+      ]
+    },
+    {
+      "id": "61_point_mass",
+      "skills": [
+        "point_mass_random_variable",
+        "random_variable_verification",
+        "probability"
+      ]
+    },
+    {
+      "id": "61_build_cdf",
+      "skills": [
+        "value_set",
+        "cdf_construction",
+        "cdf_graph_reading",
+        "cdf_interval_probability"
+      ]
+    },
+    {
+      "id": "61_read_cdf",
+      "skills": [
+        "cdf_jump_points",
+        "cdf_graph_reading",
+        "cdf_interval_probability"
+      ]
+    }
+  ]
+}
