@@ -1,0 +1,166 @@
+{
+  "version": "1.1.0",
+  "model": "lesson61_extended_analytics",
+  "lesson": "6.1",
+  "difficulty_map": {
+    "easy": 0.0,
+    "medium": 0.5,
+    "hard": 1.0,
+    "سهل": 0.0,
+    "متوسط": 0.5,
+    "متقدم": 1.0
+  },
+  "knn": {
+    "k": 3,
+    "epsilon": 0.08,
+    "prototypes": [
+      {
+        "features": [
+          0.9,
+          0.88,
+          0.05
+        ],
+        "success": 0.94
+      },
+      {
+        "features": [
+          0.76,
+          0.7,
+          0.18
+        ],
+        "success": 0.82
+      },
+      {
+        "features": [
+          0.62,
+          0.56,
+          0.34
+        ],
+        "success": 0.66
+      },
+      {
+        "features": [
+          0.46,
+          0.4,
+          0.55
+        ],
+        "success": 0.47
+      },
+      {
+        "features": [
+          0.28,
+          0.24,
+          0.78
+        ],
+        "success": 0.25
+      }
+    ]
+  },
+  "ensemble_weights": {
+    "bkt": 0.22,
+    "lr": 0.2,
+    "accuracy": 0.14,
+    "knn": 0.11,
+    "naive_bayes": 0.16,
+    "fuzzy": 0.17
+  },
+  "irt": {
+    "discrimination": 1.0,
+    "initial_theta": 0.0,
+    "initial_standard_error": 1.0,
+    "learning_rate": 0.65,
+    "difficulty": {
+      "easy": -0.7,
+      "medium": 0.0,
+      "hard": 0.7
+    }
+  },
+  "forgetting": {
+    "initial_stability_days": 1.0,
+    "correct_multiplier": 1.8,
+    "incorrect_multiplier": 0.5,
+    "minimum_stability_days": 0.3,
+    "maximum_stability_days": 60.0
+  },
+  "calibration": {
+    "window": 60
+  },
+  "grade_prediction": {
+    "weights": {
+      "ensemble": 0.5,
+      "completion": 0.25,
+      "trend": 0.15,
+      "retention": 0.1
+    },
+    "thresholds": [
+      {
+        "minimum": 0.88,
+        "label": "ممتاز",
+        "range": "90–100"
+      },
+      {
+        "minimum": 0.75,
+        "label": "جيد جدًا",
+        "range": "75–89"
+      },
+      {
+        "minimum": 0.6,
+        "label": "جيد",
+        "range": "60–74"
+      },
+      {
+        "minimum": 0.0,
+        "label": "يحتاج مراجعة",
+        "range": "أقل من 60"
+      }
+    ]
+  },
+  "naive_bayes": {
+    "prior_success": 0.55,
+    "features": {
+      "recent_accuracy_high": {
+        "success": 0.78,
+        "failure": 0.3
+      },
+      "mastery_high": {
+        "success": 0.8,
+        "failure": 0.28
+      },
+      "attempts_low": {
+        "success": 0.72,
+        "failure": 0.38
+      },
+      "help_low": {
+        "success": 0.68,
+        "failure": 0.44
+      }
+    },
+    "thresholds": {
+      "recent_accuracy_high": 0.65,
+      "mastery_high": 0.6,
+      "attempts_low": 1.4,
+      "help_low": 0.35
+    }
+  },
+  "fuzzy": {
+    "mastery": {
+      "low_end": 0.45,
+      "high_start": 0.65
+    },
+    "accuracy": {
+      "low_end": 0.45,
+      "high_start": 0.7
+    },
+    "effort": {
+      "good_attempts": 1.25,
+      "poor_attempts": 2.0,
+      "good_help_rate": 0.25,
+      "poor_help_rate": 0.65
+    },
+    "outputs": {
+      "support": 0.25,
+      "developing": 0.58,
+      "strong": 0.86
+    }
+  }
+}
